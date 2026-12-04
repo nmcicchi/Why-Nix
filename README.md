@@ -24,12 +24,6 @@ The presentation covers:
 
 ## Viewing & Building the Slides
 
-### View in Browser
-If an exported HTML file is included in the repo, open it directly in any modern web browser. While viewing:
-* **`ArrowLeft` / `ArrowRight` / `Space`** — Navigate slides and fragments
-* **`F`** — Toggle fullscreen
-* **`O`** — Toggle slide overview grid
-* **`P`** — Open presenter view (notes, timer, next-slide preview)
 
 ### Build from Markdown with Marp CLI
 To regenerate the HTML or export a PDF from `nix_nixos_presentation_deck.md`:
